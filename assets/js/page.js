@@ -33,6 +33,35 @@
     });
   });
 
+  /* Pricing page: plan type (Subscription / Pay per event) and Monthly / Yearly switch. Prices live in data-* attributes
+     on each <b data-monthly data-yearly data-event> so authors only edit the numbers in the HTML. */
+  var pricing = document.querySelector("[data-pricing]");
+  if (pricing){
+    var state = {model:"subscription", yearly:true};
+    var bill = pricing.querySelector(".zw-bill");
+    var sw = pricing.querySelector(".zw-switch");
+    var paint = function(){
+      $$("[data-yearly]", pricing).forEach(function(el){
+        el.textContent = state.model === "event" ? el.getAttribute("data-event") : (state.yearly ? el.getAttribute("data-yearly") : el.getAttribute("data-monthly"));
+      });
+      $$("[data-detail]", pricing).forEach(function(el){
+        el.textContent = el.getAttribute("data-free") ? "" : (state.model === "event" ? "/event" : (state.yearly ? "/month billed annually" : "/month billed monthly"));
+      });
+      if (bill) bill.hidden = state.model === "event";
+      if (sw) sw.setAttribute("aria-checked", String(state.yearly));
+      $$(".zw-bill [data-side]", pricing).forEach(function(el){ el.classList.toggle("on", (el.getAttribute("data-side") === "yearly") === state.yearly); });
+    };
+    $$(".zw-seg button", pricing).forEach(function(btn){
+      btn.addEventListener("click", function(){
+        state.model = btn.getAttribute("data-model");
+        $$(".zw-seg button", pricing).forEach(function(b){ b.setAttribute("aria-pressed", String(b === btn)); });
+        paint();
+      });
+    });
+    if (sw) sw.addEventListener("click", function(){ state.yearly = !state.yearly; paint(); });
+    paint();
+  }
+
   var dots = $$(".zw-dots a");
   if (dots.length && "IntersectionObserver" in window){
     var items = $$(".zw-stack-item[id]");

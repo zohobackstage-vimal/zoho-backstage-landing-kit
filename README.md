@@ -1,7 +1,7 @@
 # Zoho Backstage landing-page kit
 
 Build landing pages that look exactly like zoho.com/backstage: same header, footer, Zoho Puvi fonts, type scale, colours,
-buttons and alignment. Four ready-made layouts, one shared header and footer, no framework.
+buttons and alignment. Five ready-made layouts, one shared header and footer, no framework.
 
 > **Brand assets.** The Zoho Puvi font files and the Zoho / Zoho Backstage names and logos belong to Zoho Corporation.
 > They are included only so that pages for Zoho Backstage look right. Do not reuse them for anything else.
@@ -12,7 +12,7 @@ You need Python 3 (already on most Macs) and Git.
 
 ```bash
 git clone <this repository>  &&  cd zoho-backstage-landing-kit
-python3 scripts/new_page.py --list                                   # the four layouts
+python3 scripts/new_page.py --list                                   # the five layouts
 python3 scripts/new_page.py feature-page event-ticketing-india "Event ticketing for India"
 python3 scripts/build.py --serve                                     # http://localhost:8000/event-ticketing-india/
 ```
@@ -28,10 +28,10 @@ every layout, and `docs/style-guide.html` shows every colour, type style and spa
 
 Open this folder in Claude Code, Cursor, Codex or Copilot. The assistant reads `AGENTS.md`, introduces the kit in a few
 sentences, asks five short questions (what the page is for, who it is for, whether it needs a lead form, what content you
-have, what to call it), recommends one of the four layouts, and builds the first version for you. In Claude Code you can
+have, what to call it), recommends one of the five layouts, and builds the first version for you. In Claude Code you can
 also type `/new-page` to start that conversation.
 
-## The four layouts
+## The five layouts
 
 Zoho Backstage pages are not all built the same. Each template reproduces one live layout, measured from the real pages:
 
@@ -40,6 +40,7 @@ Zoho Backstage pages are not all built the same. Each template reproduces one li
 | `feature-page` | [event-website-builder](https://www.zoho.com/backstage/event-website-builder.html) | One capability, explained in depth | Two-column hero, logo strip, sticky cards with dot indicator, quote, CTA card, related cards, FAQ |
 | `service-page` | [jumpstart](https://www.zoho.com/backstage/jumpstart.html) | A service where you want a form fill or a call | Hero with lead form, colour tile mosaic, why, dark extras, journey timeline, plans, stories, FAQ |
 | `features-hub` | [features](https://www.zoho.com/backstage/features.html) | Catalogues and solution overviews | Blue hero with pills, sticky category sidebar, numbered sections alternating white and cream, integrations, CTA, FAQ |
+| `pricing-page` | [pricing](https://www.zoho.com/backstage/pricing.html) | Plans, prices and add-ons | Dark hero, plan-type and billing toggles, four joined plan cards, add-ons table, demo band, logos, FAQ |
 | `simple-landing` | the Comparison Hub | Campaign and comparison pages | Hero, three cards, text and image, FAQ, closing CTA |
 
 ## How the repo is organised

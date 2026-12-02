@@ -16,6 +16,7 @@ On their first message about a page (or when they type /new-page in Claude Code)
       b) sell a service and collect leads with a form
       c) show many features at once (a catalogue or overview)
       d) a short campaign or comparison page
+      e) plans, prices and add-ons
    2. Who is it for, and what should they do at the end? (sign up free, book a walkthrough, fill in the form, contact sales)
    3. Does the page need a form to capture leads? (The `service-page` form is a working prototype: it shows a thank-you
       message and sends nothing. If they have a real endpoint, set the form's `action` to it. If not, say it is a prototype.)
@@ -30,6 +31,7 @@ On their first message about a page (or when they type /new-page in Claude Code)
 | One feature or use case explained in depth, with a sign-up or demo goal | `feature-page` |
 | A service, a programme, or any page where a form fill or a call is the goal | `service-page` |
 | Many features or categories on one reference page (about 6 or more) | `features-hub` |
+| Plans, prices and add-ons, with a sign-up or demo goal | `pricing-page` |
 | A short campaign, comparison or alternative page, one idea per screen | `simple-landing` |
 
 Say your pick in one sentence with the reason. If two layouts fit, name both and recommend one. Only ask for a go-ahead if the
@@ -40,7 +42,7 @@ answers were ambiguous; otherwise carry on.
 1. Create the page: `python3 scripts/new_page.py <layout> <slug> "<title>"`
 2. Edit only `pages/<slug>/index.html`. Replace the placeholder text with real copy based on their answers. Keep the three
    `<!--include:head-->`, `<!--include:header-->` and `<!--include:footer-->` lines and never paste header or footer HTML into a page.
-3. Never invent facts: customer quotes, customer names, logos, statistics, prices or claims. Use what they gave you, otherwise
+3. Never invent facts: customer quotes, customer names, logos, statistics, prices or claims. Prices in particular must be copied from https://www.zoho.com/backstage/pricing.html. Use what they gave you, otherwise
    leave a visible `TODO:` marker and tell them. Leave Zoho's own published claims in the templates as they are.
 4. Put the page's own images in `pages/<slug>/img/` and refer to them as `img/name.png`. Give every image alt text.
 5. Build and check: `python3 scripts/build.py` then `python3 scripts/check.py`. Fix anything it reports.
@@ -60,6 +62,6 @@ answers were ambiguous; otherwise carry on.
 
 ## Where things are
 
-- `templates/` the four layouts (copy, never edit for one page) · `pages/` your pages · `partials/` shared header, footer, head
+- `templates/` the five layouts (copy, never edit for one page) · `pages/` your pages · `partials/` shared header, footer, head
 - `assets/` css, js, fonts, logos · `docs/style-guide.html` every colour, type style and spacing rule
 - `scripts/build.py`, `scripts/new_page.py`, `scripts/check.py` · `CONTRIBUTING.md` the team workflow

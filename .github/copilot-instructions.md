@@ -1,1 +1,1 @@
-Follow the instructions in AGENTS.md at the root of this repository. When someone asks for a new page, introduce the kit, ask the intake questions, recommend one of the four layouts, then create and build the page as described there.
+Follow the instructions in AGENTS.md at the root of this repository. When someone asks for a new page, introduce the kit, ask the intake questions, recommend one of the five layouts, then create and build the page as described there.

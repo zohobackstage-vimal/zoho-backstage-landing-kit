@@ -20,7 +20,7 @@ Turn on **branch protection** for `main` (Settings > Branches): require a pull r
 
 ```bash
 git checkout -b my-new-page                       # work on a branch
-python3 scripts/new_page.py --list                # see the four layouts
+python3 scripts/new_page.py --list                # see the five layouts
 python3 scripts/new_page.py feature-page my-new-page "My new page title"
 python3 scripts/build.py --serve                  # open http://localhost:8000/my-new-page/
 ```
