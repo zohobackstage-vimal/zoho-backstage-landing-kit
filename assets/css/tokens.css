@@ -22,5 +22,5 @@
   --green:#00ff99; --orange:#ffad34;
   --grad-feature:linear-gradient(115deg,#151aca 29.52%,#00037e 80.87%);   /* feature-page hero */
   --grad-service:linear-gradient(124deg,#0e129b 14.27%,#050635 97.22%);   /* services-page hero */
-  --f-light:var(--f-reg);            /* Zoho Puvi Light is used for big quotes on zoho.com; add its woff2 + @font-face to use it */
+  --f-light:"Zoho_Puvi_Light","Zoho_Puvi_Regular",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;   /* big quotes */
 }

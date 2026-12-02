@@ -88,8 +88,10 @@ repository on GitHub, choose **Add file > Create new file**, name it `.github/wo
 
 - **The header menu is a snapshot** of the live zoho.com/backstage menu (read 2026-11-27); the footer matches the live
   footer (read 2026-12-02), without the language switcher and ISO badges. Compare with the live site when Zoho changes them.
-- **Zoho Puvi Light** is used for the big quote on zoho.com. It is not in `assets/fonts/`, so quotes use Regular
-  (`--f-light` falls back to `--f-reg`). To use Light, add the woff2 and an `@font-face`, then point `--f-light` at it.
+- **Zoho Puvi Light** is used for the big quotes, as on zoho.com (`var(--f-light)`). It ships as a TrueType file
+  (`assets/fonts/Zoho_Puvi_Light.ttf`, about 300 KB) and only downloads on pages that contain a quote. Converting it to
+  `.woff2` would cut that to about 55 KB; if you do, change the `src` in `assets/css/fonts.css`. The other weights of the family
+  (Thin to Extra Black, and the italics) are not included. Add a file and an `@font-face` if a page needs one.
 - **Placeholder images** (blue boxes labelled with a size) are marked in the templates. Replace them with real screenshots.
 - **Request demo / sign-up** buttons point at the real Zoho Backstage pages. The hero form in `service-page` is a working
   prototype: it validates, shows a thank-you message and sends nothing. To collect real leads, set the form's `action`
