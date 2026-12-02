@@ -1,0 +1,22 @@
+/* Footer: grey (#f3f3f3), three link columns with Zoho Puvi SemiBold 23px headings, support e-mail + social, legal row.
+   Same content as the live zoho.com/backstage footer. Aligned to the same 1280px column as the header logo and menu. */
+.zfoot{background:#f3f3f3;color:#000}
+.zfoot a{color:#404040}
+.zfoot a:hover{color:var(--link);text-decoration:none}
+.zfoot-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;padding:56px 0 36px}
+.zfoot-box+.zfoot-box{margin-top:32px}
+.zfoot h3{font-family:var(--f-semi);font-size:23px;line-height:1.3;color:#000;margin-bottom:10px}
+.zfoot ul{list-style:none;margin:0;padding:0}
+.zfoot-box li{font-size:15px;line-height:1.5;margin:0 0 6px}
+.zfoot-meta{display:flex;align-items:center;gap:28px;flex-wrap:wrap;padding:0 0 32px}
+.zfoot-mail{font-size:15px}
+.zfoot-social{display:flex;gap:14px}
+.zfoot-social a{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;color:#404040}
+.zfoot-social a:hover{background:var(--blue);color:#fff}
+.zfoot-social svg{width:18px;height:18px}
+.zfoot-legal{border-top:1px solid #dcdcdc;padding:22px 0 28px}
+.zfoot-legal ul{display:flex;flex-wrap:wrap;gap:8px 22px}
+.zfoot-legal li a{font-size:13px;color:#000}
+.zfoot-legal p{margin-top:14px;font-size:13px;color:#404040}
+@media (max-width:980px){ .zfoot-cols{grid-template-columns:1fr 1fr;gap:36px} }
+@media (max-width:600px){ .zfoot-cols{grid-template-columns:1fr;padding:40px 0 24px} .zfoot h3{font-size:21px} }

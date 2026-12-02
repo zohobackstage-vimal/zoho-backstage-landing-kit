@@ -1,0 +1,15 @@
+/* Hero: blue band with two decorative rings. Eyebrow, H1, lead, buttons. */
+.hero{background:var(--blue);color:#fff;position:relative;z-index:60;padding:calc(72px + var(--bar-h)) 0 84px}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.hero-bg:before,.hero-bg:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
+.hero-bg:before{width:760px;height:760px;right:-220px;top:-300px;box-shadow:0 0 0 90px rgba(255,255,255,.035),0 0 0 180px rgba(255,255,255,.03)}
+.hero-bg:after{width:420px;height:420px;left:-160px;bottom:-250px}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{color:#fff;font-size:clamp(30px,3.6vw,46px);line-height:1.15;max-width:760px}
+.hero p.lead{max-width:640px;margin-top:18px;font-size:18px;line-height:1.55;color:rgba(255,255,255,.92)}
+.hero-cta{margin-top:28px;gap:12px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+@media (max-width:600px){
+  .hero{padding:calc(36px + var(--bar-h)) 0 56px}
+  .hero-cta .btn{flex:1 1 100%}
+}

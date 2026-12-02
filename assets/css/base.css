@@ -1,0 +1,89 @@
+/* Base: reset, typography, page column, buttons, sections, cards, grids. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f-reg);font-size:17px;line-height:1.5;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{margin:0;color:var(--navy);font-weight:400}
+h1{font-family:var(--f-bold)}
+h2{font-family:var(--f-bold);font-size:28px;line-height:1.25}
+h3{font-family:var(--f-bold);font-size:21px;line-height:1.3}
+h4{font-family:var(--f-semi);font-size:16px}
+p{margin:0}
+/* Zoho Puvi ships one face per weight, so never let the browser fake a bold on top of it */
+b,strong,th,dt{font-weight:400}
+b,strong{font-family:var(--f-semi)}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #7f84ff;outline-offset:2px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--f-med);font-size:15px;line-height:1.2;padding:13px 24px;border-radius:4px;border:1px solid transparent;text-transform:none;white-space:nowrap}
+.btn:hover{text-decoration:none}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-white{background:#fff;color:#000;border-color:#fff}.btn-white:hover{background:#f0f1ff}
+.btn-black{background:#000;color:#fff}.btn-black:hover{background:#222}
+.btn-line{background:#fff;border-color:var(--line2);color:var(--navy)}.btn-line:hover{border-color:var(--navy)}
+.btn-sm{padding:9px 16px;font-size:14px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.muted{color:var(--muted)}.faint{color:var(--faint)}.sm{font-size:14px}.xs{font-size:12.5px}
+
+/* ---- Sections: <section class="band"> (white) or <section class="band tint"> (cream). Heading block = .sec-head ---- */
+.band{padding:var(--band) 0}
+.band.tint{background:var(--cream)}
+.sec-head{max-width:740px;margin:0 auto 40px;text-align:center}
+.sec-head h2{font-size:clamp(28px,3vw,38px);line-height:1.2}
+.sec-head p{margin:14px auto 0;max-width:640px;font-size:18px;line-height:1.55;color:var(--muted)}
+.kicker{font-family:var(--f-semi);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.eyebrow{font-family:var(--f-semi);font-size:13px;letter-spacing:.09em;text-transform:uppercase;opacity:.85;margin-bottom:14px}
+
+/* ---- Cards and grids ---- */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;align-items:center}
+.split h2{margin-bottom:14px}
+.split p{color:var(--muted);font-size:18px;line-height:1.55}
+.ticks{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;line-height:1.5}
+.ticks li:before{content:"\2713";color:var(--blue);font-family:var(--f-semi);flex:none}
+.ic-badge{width:48px;height:48px;border-radius:12px;background:var(--soft);color:var(--blue);display:grid;place-items:center;margin-bottom:16px;font-family:var(--f-bold);font-size:20px}
+.media-ph{aspect-ratio:4/3;border-radius:20px;background:linear-gradient(135deg,var(--soft),#dfe2ff);display:grid;place-items:center;color:var(--blue);font-family:var(--f-semi);text-align:center;padding:24px}
+.pill{font-family:var(--f-med);font-size:13.5px;border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:99px;background:rgba(255,255,255,.08)}
+
+/* ---- Inline call-to-action strip ---- */
+.cta-strip{margin-top:28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--soft);border-radius:var(--r);padding:20px 24px}
+.cta-strip b{display:block;font-family:var(--f-bold);font-size:18px;color:var(--navy)}
+
+/* ---- FAQ / disclosure ---- */
+.disc{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.disc>summary{list-style:none;cursor:pointer;padding:15px 20px;font-family:var(--f-semi);font-size:15.5px;color:var(--navy);display:flex;align-items:center;gap:10px;border-radius:var(--r)}
+.disc>summary::-webkit-details-marker{display:none}
+.disc>summary:after{content:"";margin-left:auto;flex:none;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);margin-top:-4px}
+.disc[open]>summary:after{transform:rotate(-135deg);margin-top:4px}
+.disc>summary:hover{background:#fafbff}
+.disc-b{padding:6px 20px 22px;color:var(--muted)}
+.faq{max-width:820px;margin:0 auto}
+
+/* ---- Closing call-to-action band (black) ---- */
+.closing{background:#000;color:#fff;padding:96px 0;text-align:center}
+.closing h2{color:#fff;font-size:30px;max-width:700px;margin:0 auto}
+.closing p{max-width:620px;margin:14px auto 32px;color:#c8cbe0}
+.closing .row{justify-content:center}
+
+@media (max-width:980px){
+  .grid3{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:32px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  h2{font-size:24px}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .card{padding:20px 18px}
+  .closing{padding:64px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+

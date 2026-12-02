@@ -1,0 +1,105 @@
+/* Header = Zoho global strip (white, full width) + Zoho Backstage bar (blue, content column).
+   Copied from the live Comparison Hub header; do not restyle it per page. */
+.top{position:relative;z-index:70;background:#fff}
+/* Zoho global header strip: Zoho logo, product links, All Products, search, language, Sign In, Get Started */
+.zgh{border-bottom:1px solid #eee}
+.zgh .wrap{display:flex;align-items:center;gap:38px;min-height:77px;max-width:none;padding:0 24px 0 16px}
+.zoho-logo{display:block;flex:none;line-height:0}
+.zoho-svg{height:56px;width:auto;display:block}
+.zgh-nav{display:flex;align-items:center;gap:25px;flex:1;min-width:0;overflow:hidden}
+.zgh-nav .fit-hide{display:none}
+.zgh-nav a,.zgh-all{font-family:var(--f-reg);font-size:16px;color:#000;white-space:nowrap}
+.zgh-nav a:hover,.zgh-all:hover{color:var(--link);text-decoration:none}
+.zgh-all{display:inline-flex;align-items:center;gap:9px;background:none;border:0;padding:0}
+.zgh-all:after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-4px}
+.zgh-util{display:flex;align-items:center;gap:22px;margin-left:auto}
+.zgh-srch{background:none;border:0;padding:4px;line-height:0}
+.srch-svg{width:17px;height:17px;display:block}
+.zgh-lang{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:#000}
+.zgh-lang svg{width:16px;height:16px}
+.signin{font-family:var(--f-med);font-size:15px;color:var(--red);padding:8px 13px;margin:0 -17px 0 5px}
+.signin:hover{text-decoration:none;color:var(--red-d)}
+.zgh-start{font-family:var(--f-med);font-size:15px;color:#fff;background:var(--red);border-radius:2px;padding:8px 13px;line-height:1.4;white-space:nowrap}
+.zgh-start:hover{background:var(--red-d);color:#fff;text-decoration:none}
+.top-main{background:var(--blue)}
+.top-main .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px;max-width:var(--wrap)}
+.brand{display:block;flex:none;line-height:0}
+.logo-svg{height:44px;width:auto;display:block}
+.pnav{display:flex;align-items:center}
+.pnav ul{list-style:none;margin:0;padding:0}
+.pnav>ul{display:flex;gap:40px;align-items:center}
+.pnav>ul>li{position:relative}
+.pnav .dd-t,.pnav a.nt{display:block;background:none;border:0;padding:28px 0;font-family:var(--f-reg);font-size:15px;color:#fff;line-height:1.2;white-space:nowrap}
+.pnav a.nt:hover{text-decoration:none;color:#fff;opacity:.8}
+.pnav .dd-t:after{content:"";display:inline-block;margin-left:6px;border:4px solid transparent;border-top:5px solid currentColor;border-bottom:0;vertical-align:1px}
+.pnav .dd-t:hover,.has-dd.open>.dd-t{color:#fff;opacity:.8}
+.pnav .dd{display:none;position:absolute;top:100%;left:-20px;min-width:240px;background:#fff;box-shadow:0 12px 34px rgba(0,0,0,.16);border-top:2px solid var(--blue);padding:10px 0;z-index:80}
+.pnav .dd a{display:block;padding:7px 20px;font-size:14px;color:#000;white-space:nowrap}
+.pnav .dd a:hover{background:#f4f5ff;color:var(--link);text-decoration:none}
+.pnav .dd a.hl{color:var(--red);font-family:var(--f-med)}
+.pnav .grp{position:relative}
+.pnav .grp-t{display:block;width:100%;text-align:left;background:none;border:0;padding:7px 40px 7px 20px;font-size:15px;color:#000;position:relative}
+.pnav .grp-t:after{content:"";position:absolute;right:18px;top:50%;margin-top:-4px;border:4px solid transparent;border-left:5px solid currentColor;border-right:0}
+.pnav .grp-t:hover,.pnav .grp.open>.grp-t{background:#f4f5ff;color:var(--link)}
+.pnav .sub{display:none;position:absolute;left:100%;top:-10px;min-width:230px;background:#fff;box-shadow:0 12px 34px rgba(0,0,0,.16);border-top:2px solid var(--blue);padding:10px 0}
+.pnav .grp.open>.sub{display:block}
+.has-dd.open>.dd{display:block}
+@media (hover:hover) and (min-width:981px){
+  .has-dd:hover>.dd{display:block}
+  .grp:hover>.sub{display:block}
+}
+.burger{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.5);border-radius:6px;background:transparent;position:relative}
+.burger:before,.burger:after,.burger i{content:"";position:absolute;left:11px;right:11px;height:2px;background:#fff;top:15px}
+.burger i{top:21px}.burger:after{top:27px}
+@media (max-width:980px){
+  .zgh-nav{display:none}
+  .zgh .wrap{min-height:64px}
+  .zoho-svg{height:46px}
+  .burger{display:block}
+  .pnav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid #eee;box-shadow:0 14px 30px rgba(0,0,0,.14);max-height:70vh;overflow:auto;z-index:80}
+  .pnav.open{display:block}
+  .top-main{position:relative}
+  .top-main .wrap{min-height:64px}
+  .pnav>ul{display:block;padding:8px 24px 16px}
+  .pnav>ul>li{border-bottom:1px solid #f0f0f0}
+  .pnav .dd-t,.pnav a.nt{width:100%;text-align:left;padding:15px 0;font-size:16px;color:#000}
+  .pnav a.nt:hover,.pnav .dd-t:hover,.has-dd.open>.dd-t{color:var(--link);opacity:1}
+  .pnav .dd,.pnav .sub{position:static;box-shadow:none;border-top:0;padding:0 0 8px 12px;min-width:0}
+  .pnav .dd a{white-space:normal;padding:9px 8px}
+  .pnav .grp-t{padding:9px 28px 9px 8px}
+  .pnav .grp-t:after{right:8px}
+}
+@media (max-width:600px){
+  .zgh-lang,.zgh-srch{display:none}
+  .zgh-util{gap:16px}
+}
+
+/* ---- Backstage bar: transparent over the hero, white and fixed once the page is scrolled (as on zoho.com) ----
+   The bar is taken out of the page flow so the hero's colour runs underneath it; hero sections add --bar-h of top padding.
+   Pages whose first section is light: put data-header="light" on <body> (dark menu + colour logo from the start)
+   and give that section the class .under-header. */
+:root{--bar-h:76px}
+.top-main{position:absolute;left:0;right:0;background:transparent;z-index:75}
+.top-main .logo-svg.on-light{display:none}
+.top-main .pnav{margin-left:auto}
+.top-main .zgh-accounts{display:none;align-items:center;gap:8px;margin-left:20px}
+.top-main .zgh-accounts .signin{margin:0}
+.top-main.is-stuck{position:fixed;top:0;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.05);animation:zw-slide .3s ease both}
+@keyframes zw-slide{from{transform:translateY(-100%)}to{transform:none}}
+.top-main.is-stuck .logo-svg.on-dark,[data-header=light] .top-main .logo-svg.on-dark{display:none}
+.top-main.is-stuck .logo-svg.on-light,[data-header=light] .top-main .logo-svg.on-light{display:block}
+.top-main.is-stuck .zgh-accounts{display:flex}
+.top-main.is-stuck .pnav>ul{gap:0}
+.top-main.is-stuck .pnav .dd-t,.top-main.is-stuck .pnav a.nt,[data-header=light] .top-main .pnav .dd-t,[data-header=light] .top-main .pnav a.nt{color:#000}
+.top-main.is-stuck .pnav .dd-t,.top-main.is-stuck .pnav a.nt{font-size:14px;padding:25px 20px}
+.top-main.is-stuck .pnav a.nt:hover,.top-main.is-stuck .pnav .dd-t:hover,.top-main.is-stuck .has-dd.open>.dd-t{color:var(--link);opacity:1}
+@media (max-width:980px){
+  :root{--bar-h:64px}
+  .top-main{position:absolute}
+  .top-main.is-stuck{position:fixed}
+  .top-main .zgh-accounts,.top-main.is-stuck .zgh-accounts{display:none}
+  .top-main.is-stuck .burger,[data-header=light] .top-main .burger{border-color:#c4c7d6}
+  .top-main.is-stuck .burger:before,.top-main.is-stuck .burger:after,.top-main.is-stuck .burger i,[data-header=light] .top-main .burger:before,[data-header=light] .top-main .burger:after,[data-header=light] .top-main .burger i{background:#000}
+  .top-main.is-stuck .pnav .dd-t,.top-main.is-stuck .pnav a.nt{padding:15px 0;font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){.top-main.is-stuck{animation:none}}

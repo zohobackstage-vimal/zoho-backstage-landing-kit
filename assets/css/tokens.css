@@ -1,0 +1,26 @@
+/* Design tokens: colours, Zoho Puvi font stacks, radius, page width. Change them here, nowhere else. */
+:root{
+  --blue:#0c12f4; --blue-d:#070bbd; --link:#0d12ea; --red:#e42527; --red-d:#c81b1d; --navy:#0b0c2a;
+  --text:#000; --text2:#333; --muted:#465166; --faint:#6e707a; --line:#e3e6ee; --line2:#cfd4e0;
+  --pale:#f8fcff; --cream:#fdf6f1; --soft:#eef0ff; --white:#fff;
+  --f-reg:"Zoho_Puvi_Regular",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-med:"Zoho_Puvi_Medium","Zoho_Puvi_Regular",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-semi:"Zoho_Puvi_SemiBold","Zoho_Puvi_Medium",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-bold:"Zoho_Puvi_Bold","Zoho_Puvi_SemiBold",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:12px; --wrap:1328px; /* 1280px of content + 24px gutters, the column the Backstage logo and menu sit in */
+  --band:80px; /* vertical padding of a page section */
+}
+@media (max-width:768px){:root{--band:56px}}
+@media (max-width:600px){:root{--band:44px}}
+
+/* Page-layout tokens (feature page, services page, features hub). Body content on these pages sits in a 1140px column;
+   the header above stays in the 1280px column. */
+:root{
+  --page-wrap:1188px;                /* 1140px of content + 24px gutters */
+  --navy-deep:#010131; --navy-blue:#020167; --hub-blue:#0d12ea;
+  --peach:#fff6f0; --peach-line:#f5e0d2; --card-line:#d5d5d5; --rule:#cbcbcb;
+  --green:#00ff99; --orange:#ffad34;
+  --grad-feature:linear-gradient(115deg,#151aca 29.52%,#00037e 80.87%);   /* feature-page hero */
+  --grad-service:linear-gradient(124deg,#0e129b 14.27%,#050635 97.22%);   /* services-page hero */
+  --f-light:var(--f-reg);            /* Zoho Puvi Light is used for big quotes on zoho.com; add its woff2 + @font-face to use it */
+}

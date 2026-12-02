@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!--include:head-->
+<title>Zoho Backstage landing-page kit</title>
+<meta name="description" content="Starter templates for Zoho Backstage landing pages.">
+<style>
+.lay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.lay .card{display:flex;flex-direction:column}
+.lay .tag{font-family:var(--f-semi);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.lay dl{margin:14px 0 22px;font-size:15px;display:grid;grid-template-columns:110px 1fr;gap:6px 14px}.lay dt{color:var(--muted)}.lay dd{margin:0}
+.lay .btn{align-self:flex-start;margin-top:auto}
+@media (max-width:760px){.lay{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<!--include:header-->
+<main>
+<section class="hero"><div class="hero-bg" aria-hidden="true"></div><div class="wrap"><div class="eyebrow">Zoho Backstage landing-page kit</div><h1>Pick the layout that fits your page</h1><p class="lead">Zoho Backstage pages are not all built the same. Each template below reproduces one of the live layouts, with the same header, footer, fonts and spacing.</p>
+<div class="row hero-cta"><a class="btn btn-white" href="docs/style-guide.html">Open the style guide</a></div></div></section>
+<section class="band"><div class="wrap">
+  <div class="lay">
+    <article class="card"><div class="tag">Layout 1</div><h3>Feature page</h3><p>Explains one capability in depth, with a story built from sticky cards.</p>
+      <dl><dt>Live example</dt><dd><a href="https://www.zoho.com/backstage/event-website-builder.html">event-website-builder</a></dd><dt>Use it for</dt><dd>A single product feature or use case</dd><dt>Sections</dt><dd>Two-column hero, logo strip, sticky cards with dots, quote, CTA card, related cards, FAQ</dd></dl>
+      <a class="btn btn-red" href="templates/feature-page.html">Open template</a></article>
+    <article class="card"><div class="tag">Layout 2</div><h3>Services / lead-generation page</h3><p>Sells a service and captures leads with a form in the hero.</p>
+      <dl><dt>Live example</dt><dd><a href="https://www.zoho.com/backstage/jumpstart.html">jumpstart</a></dd><dt>Use it for</dt><dd>Services, programmes, anything where you want a call or a form fill</dd><dt>Sections</dt><dd>Hero with form, colour tile mosaic, why, dark exclusives, journey timeline, plans, stories, FAQ</dd></dl>
+      <a class="btn btn-red" href="templates/service-page.html">Open template</a></article>
+    <article class="card"><div class="tag">Layout 3</div><h3>Features hub</h3><p>A long reference page with a sticky category menu and numbered sections.</p>
+      <dl><dt>Live example</dt><dd><a href="https://www.zoho.com/backstage/features.html">features</a></dd><dt>Use it for</dt><dd>Catalogues, solution overviews, anything with many categories</dd><dt>Sections</dt><dd>Blue hero with pills, logo strip, sidebar + alternating category sections, integrations, CTA, FAQ</dd></dl>
+      <a class="btn btn-red" href="templates/features-hub.html">Open template</a></article>
+    <article class="card"><div class="tag">Layout 4</div><h3>Simple landing page</h3><p>A short one-screen-per-idea page, as used by the Comparison Hub.</p>
+      <dl><dt>Live example</dt><dd><a href="https://www.zoho.com/backstage/eventbrite-alternative.html">eventbrite-alternative</a> (similar)</dd><dt>Use it for</dt><dd>Campaign and comparison pages</dd><dt>Sections</dt><dd>Hero, three cards, text and image, FAQ, closing CTA</dd></dl>
+      <a class="btn btn-red" href="templates/simple-landing.html">Open template</a></article>
+  </div>
+</div></section>
+</main>
+<!--include:footer-->
+<script src="{{root}}assets/js/header.js"></script>
+</body>
+</html>

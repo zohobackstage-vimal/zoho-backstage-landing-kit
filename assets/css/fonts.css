@@ -1,0 +1,5 @@
+/* Zoho Puvi: the four files zoho.com/backstage loads. One face per weight, so never use font-weight:bold on top of them. */
+@font-face{font-family:"Zoho_Puvi_Regular";src:url("../fonts/Zoho_Puvi_Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Zoho_Puvi_Medium";src:url("../fonts/Zoho_Puvi_Medium.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Zoho_Puvi_SemiBold";src:url("../fonts/Zoho_Puvi_Semibold.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Zoho_Puvi_Bold";src:url("../fonts/Zoho_Puvi_Bold.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
