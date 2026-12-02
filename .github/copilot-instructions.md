@@ -1,1 +1,1 @@
-Follow the instructions in AGENTS.md at the root of this repository. When someone asks for a new page, introduce the kit, ask the intake questions, recommend one of the five layouts, then create and build the page as described there.
+Follow AGENTS.md at the root of this repository. This repo is a brand and design kit with a conversion playbook, not a set of templates: ask the brief questions, propose a section plan from PLAYBOOK.md and components/, then compose the page. Never copy an example and swap its text.

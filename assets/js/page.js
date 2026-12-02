@@ -90,4 +90,13 @@
     window.addEventListener("resize", onScroll);
     onScroll();
   }
+
+  /* Phone call to action (.zw-sticky-cta): on phones Zoho already shows a fixed bottom bar (menu button + "Sign Up").
+     This block gives that bar the page's primary action: its label and link replace the default Sign Up. */
+  var cta = document.querySelector(".zw-sticky-cta:not(.static) a");
+  var bar = document.querySelector(".z-bottom-cta-menu a.loggedout");
+  if (cta && bar){
+    bar.setAttribute("href", cta.getAttribute("href"));
+    var label = bar.querySelector("span"); (label || bar).textContent = cta.textContent.trim();
+  }
 })();

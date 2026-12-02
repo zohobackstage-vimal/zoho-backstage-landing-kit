@@ -5,7 +5,7 @@
     python3 scripts/build.py --serve    # builds, then serves ./site at http://localhost:8000
 
 Sources:   pages/      your landing pages        -> site/<slug>/index.html
-           templates/  starting points           -> site/templates/
+           examples/   reference only            -> site/examples/
            docs/       style guide               -> site/docs/
 Shared:    partials/head.html, header.html, footer.html (single source of truth), assets/ (css, js, fonts, images)
 
@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
-SOURCES = {"pages": "", "templates": "templates", "docs": "docs"}   # source folder -> folder inside site/
+SOURCES = {"pages": "", "examples": "examples", "docs": "docs"}   # source folder -> folder inside site/
 INCLUDES = ("head", "header", "footer")
 
 
